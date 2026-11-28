@@ -1,0 +1,17 @@
+test_01_valid_graph (test_sere_schema_v02.TestSEREGraph.test_01_valid_graph) ... ok
+test_02_multiple_objects (test_sere_schema_v02.TestSEREGraph.test_02_multiple_objects) ... ok
+test_03_unknown_information (test_sere_schema_v02.TestSEREGraph.test_03_unknown_information) ... ok
+test_04_duplicate_node_id (test_sere_schema_v02.TestSEREGraph.test_04_duplicate_node_id) ... ok
+test_05_unknown_relation_target (test_sere_schema_v02.TestSEREGraph.test_05_unknown_relation_target) ... ok
+test_06_invalid_relation_type (test_sere_schema_v02.TestSEREGraph.test_06_invalid_relation_type) ... ok
+test_07_invalid_evidence_offsets (test_sere_schema_v02.TestSEREGraph.test_07_invalid_evidence_offsets) ... ok
+test_08_incorrect_evidence_text (test_sere_schema_v02.TestSEREGraph.test_08_incorrect_evidence_text) ... ok
+test_09_explicit_without_evidence (test_sere_schema_v02.TestSEREGraph.test_09_explicit_without_evidence) ... ok
+test_10_unknown_with_value (test_sere_schema_v02.TestSEREGraph.test_10_unknown_with_value) ... ok
+test_11_undefined_field (test_sere_schema_v02.TestSEREGraph.test_11_undefined_field) ... ok
+test_12_json_roundtrip (test_sere_schema_v02.TestSEREGraph.test_12_json_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
